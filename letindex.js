@@ -7,6 +7,15 @@
    - Cart notification toast
    - Quantity input guard
    ============================================================ */
+// -Open and close navbar menu on mobile
+const toggle = document.getElementById("menuToggle");
+const menu = document.getElementById("mobileMenu");
+
+toggle.addEventListener("click", () => {
+  const isOpen = menu.classList.toggle("open");
+  toggle.classList.toggle("open", isOpen);
+  toggle.setAttribute("aria-expanded", isOpen);
+});
 
 document.addEventListener("DOMContentLoaded", () => {
   /* ──────────────────────────────────────────
